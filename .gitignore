@@ -1,0 +1,15 @@
+# PyCharm settings
+.idea/
+
+# Python compiled files (נוצרים אוטומטית בהרצה)
+__pycache__/
+*.py[cod]
+
+# Local received files (אנחנו לא רוצים להעלות את הקבצים שהעברת בבדיקות)
+files/
+received_files/
+*.log
+
+# Virtual Environment (אם יש לך)
+venv/
+env/
